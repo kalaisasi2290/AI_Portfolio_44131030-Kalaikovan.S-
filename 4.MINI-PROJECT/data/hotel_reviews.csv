@@ -1,0 +1,101 @@
+﻿review_id,hotel_branch,stay_month,rating,review_text
+1,Delhi,2026-01,2,The bill included an incorrect extra charge.
+2,Bangalore,2026-02,3,There was too much noise from the corridor at night.
+3,Hyderabad,2026-03,2,The room was dirty and housekeeping did not respond.
+4,Mumbai,2026-04,5,Very pleasant stay. The room was clean and comfortable.
+5,Bangalore,2026-05,5,"Quick check-in, excellent breakfast and attentive staff."
+6,Hyderabad,2026-06,3,Check-in took too long and the front desk was unhelpful.
+7,Mumbai,2025-07,1,The bathroom was not cleaned properly and smelled bad.
+8,Chennai,2025-08,3,The air conditioner made a loud noise.
+9,Delhi,2025-09,1,There was water leaking in the bathroom.
+10,Mumbai,2025-10,4,Good location and helpful reception staff.
+11,Chennai,2025-11,5,"Excellent service, clean room and friendly staff."
+12,Delhi,2025-12,4,"Staff were polite, but room service was a little slow."
+13,Bangalore,2026-01,1,The shower was broken and maintenance did not fix it.
+14,Hyderabad,2026-02,2,The room was dirty and housekeeping did not respond.
+15,Delhi,2026-03,3,The Wi-Fi connection kept disconnecting.
+16,Bangalore,2026-04,2,The room was not ready at the promised check-in time.
+17,Hyderabad,2026-05,3,Check-in took too long and the front desk was unhelpful.
+18,Mumbai,2026-06,2,The food quality was poor and service was very slow.
+19,Chennai,2025-07,4,Clean property and good value for money.
+20,Hyderabad,2025-08,1,There was water leaking in the bathroom.
+21,Mumbai,2025-09,3,There was too much noise from the corridor at night.
+22,Chennai,2025-10,4,Comfortable stay and the breakfast was good.
+23,Delhi,2025-11,4,"Staff were polite, but room service was a little slow."
+24,Bangalore,2025-12,5,"Quick check-in, excellent breakfast and attentive staff."
+25,Chennai,2026-01,1,The AC was not working throughout the night.
+26,Delhi,2026-02,3,The Wi-Fi connection kept disconnecting.
+27,Bangalore,2026-03,3,The air conditioner made a loud noise.
+28,Hyderabad,2026-04,2,The restaurant food was cold when it arrived.
+29,Mumbai,2026-05,2,The food quality was poor and service was very slow.
+30,Bangalore,2026-06,5,"Excellent service, clean room and friendly staff."
+31,Hyderabad,2025-07,2,The bill included an incorrect extra charge.
+32,Mumbai,2025-08,3,There was too much noise from the corridor at night.
+33,Chennai,2025-09,2,The room was dirty and housekeeping did not respond.
+34,Delhi,2025-10,5,Very pleasant stay. The room was clean and comfortable.
+35,Mumbai,2025-11,5,"Quick check-in, excellent breakfast and attentive staff."
+36,Chennai,2025-12,3,Check-in took too long and the front desk was unhelpful.
+37,Delhi,2026-01,1,The bathroom was not cleaned properly and smelled bad.
+38,Bangalore,2026-02,3,The air conditioner made a loud noise.
+39,Hyderabad,2026-03,1,There was water leaking in the bathroom.
+40,Delhi,2026-04,4,Good location and helpful reception staff.
+41,Bangalore,2026-05,5,"Excellent service, clean room and friendly staff."
+42,Hyderabad,2026-06,4,"Staff were polite, but room service was a little slow."
+43,Mumbai,2025-07,1,The shower was broken and maintenance did not fix it.
+44,Chennai,2025-08,2,The room was dirty and housekeeping did not respond.
+45,Hyderabad,2025-09,3,The Wi-Fi connection kept disconnecting.
+46,Mumbai,2025-10,2,The room was not ready at the promised check-in time.
+47,Chennai,2025-11,3,Check-in took too long and the front desk was unhelpful.
+48,Delhi,2025-12,2,The food quality was poor and service was very slow.
+49,Bangalore,2026-01,4,Clean property and good value for money.
+50,Chennai,2026-02,1,There was water leaking in the bathroom.
+51,Delhi,2026-03,3,There was too much noise from the corridor at night.
+52,Bangalore,2026-04,4,Comfortable stay and the breakfast was good.
+53,Hyderabad,2026-05,4,"Staff were polite, but room service was a little slow."
+54,Mumbai,2026-06,5,"Quick check-in, excellent breakfast and attentive staff."
+55,Bangalore,2025-07,1,The AC was not working throughout the night.
+56,Hyderabad,2025-08,3,The Wi-Fi connection kept disconnecting.
+57,Mumbai,2025-09,3,The air conditioner made a loud noise.
+58,Chennai,2025-10,2,The restaurant food was cold when it arrived.
+59,Delhi,2025-11,2,The food quality was poor and service was very slow.
+60,Mumbai,2025-12,5,"Excellent service, clean room and friendly staff."
+61,Chennai,2026-01,2,The bill included an incorrect extra charge.
+62,Delhi,2026-02,3,There was too much noise from the corridor at night.
+63,Bangalore,2026-03,2,The room was dirty and housekeeping did not respond.
+64,Hyderabad,2026-04,5,Very pleasant stay. The room was clean and comfortable.
+65,Delhi,2026-05,5,"Quick check-in, excellent breakfast and attentive staff."
+66,Bangalore,2026-06,3,Check-in took too long and the front desk was unhelpful.
+67,Hyderabad,2025-07,1,The bathroom was not cleaned properly and smelled bad.
+68,Mumbai,2025-08,3,The air conditioner made a loud noise.
+69,Chennai,2025-09,1,There was water leaking in the bathroom.
+70,Hyderabad,2025-10,4,Good location and helpful reception staff.
+71,Mumbai,2025-11,5,"Excellent service, clean room and friendly staff."
+72,Chennai,2025-12,4,"Staff were polite, but room service was a little slow."
+73,Delhi,2026-01,1,The shower was broken and maintenance did not fix it.
+74,Bangalore,2026-02,2,The room was dirty and housekeeping did not respond.
+75,Chennai,2026-03,3,The Wi-Fi connection kept disconnecting.
+76,Delhi,2026-04,2,The room was not ready at the promised check-in time.
+77,Bangalore,2026-05,3,Check-in took too long and the front desk was unhelpful.
+78,Hyderabad,2026-06,2,The food quality was poor and service was very slow.
+79,Mumbai,2025-07,4,Clean property and good value for money.
+80,Bangalore,2025-08,1,There was water leaking in the bathroom.
+81,Hyderabad,2025-09,3,There was too much noise from the corridor at night.
+82,Mumbai,2025-10,4,Comfortable stay and the breakfast was good.
+83,Chennai,2025-11,4,"Staff were polite, but room service was a little slow."
+84,Delhi,2025-12,5,"Quick check-in, excellent breakfast and attentive staff."
+85,Mumbai,2026-01,1,The AC was not working throughout the night.
+86,Chennai,2026-02,3,The Wi-Fi connection kept disconnecting.
+87,Delhi,2026-03,3,The air conditioner made a loud noise.
+88,Bangalore,2026-04,2,The restaurant food was cold when it arrived.
+89,Hyderabad,2026-05,2,The food quality was poor and service was very slow.
+90,Delhi,2026-06,5,"Excellent service, clean room and friendly staff."
+91,Bangalore,2025-07,2,The bill included an incorrect extra charge.
+92,Hyderabad,2025-08,3,There was too much noise from the corridor at night.
+93,Mumbai,2025-09,2,The room was dirty and housekeeping did not respond.
+94,Chennai,2025-10,5,Very pleasant stay. The room was clean and comfortable.
+95,Hyderabad,2025-11,5,"Quick check-in, excellent breakfast and attentive staff."
+96,Mumbai,2025-12,3,Check-in took too long and the front desk was unhelpful.
+97,Chennai,2026-01,1,The bathroom was not cleaned properly and smelled bad.
+98,Delhi,2026-02,3,The air conditioner made a loud noise.
+99,Bangalore,2026-03,1,There was water leaking in the bathroom.
+100,Chennai,2026-04,4,Good location and helpful reception staff.
